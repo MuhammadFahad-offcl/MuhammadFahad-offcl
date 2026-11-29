@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="176" viewBox="0 0 430 176" role="img" aria-label="VoxFlow_Website"><style>
+.s{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.v{font-size:40px;font-weight:800;fill:#F8FAFC}
+.v2{font-size:30px;font-weight:800;fill:#F8FAFC}
+.l{font-size:15px;fill:#CBD5E1}
+.d{font-size:13px;fill:#94A3B8}
+.h{font-size:22px;font-weight:700;fill:#F8FAFC}
+.c{animation:pop .55s ease-out both}
+.dot{animation:pulse 2s ease-in-out infinite}
+.card{animation:rise .7s ease-out both}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.c{transform-box:fill-box;transform-origin:center}
+</style><rect x=".5" y=".5" width="429" height="175" rx="16" fill="#0F172A" stroke="#1E293B"/><rect x="0" y="24" width="4" height="128" rx="2" fill="#E34C26"/><text x="24" y="40" class="s" style="font-size:18px;font-weight:700;fill:#F8FAFC">VoxFlow_Website</text><text x="408" y="39" text-anchor="end" class="m d" style="font-size:12px">3d ago</text><text x="24" y="124" class="m" style="font-size:12.5px;fill:#7DD3FC">› Section redesign, CTAs and phone optimization…</text><circle cx="29" cy="152" r="5" fill="#E34C26"/><text x="40" y="157" class="s l" style="font-size:13px">HTML</text><text x="406" y="157" text-anchor="end" class="s" style="font-size:13px;fill:#38BDF8">live ↗</text></svg>

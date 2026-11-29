@@ -92,6 +92,14 @@ fahad = {
 ## 🔥 Latest pushes
 
 <!-- PROJECTS:START -->
+<p align="center">
+  <a href="https://github.com/MuhammadFahad-offcl/voxflow-lead-engine"><img src="assets/cards/voxflow-lead-engine.svg" width="49%" alt="voxflow-lead-engine: Evidence-based lead engine for local businesses: finds clinics, scores them, and picks one service per lead with a HazelJS agent. Demo mode included. Calls and booking are on the roadmap."></a>
+  <a href="https://github.com/MuhammadFahad-offcl/Webathon"><img src="assets/cards/Webathon.svg" width="49%" alt="Webathon: repository"></a>
+  <a href="https://github.com/MuhammadFahad-offcl/Portfolio"><img src="assets/cards/Portfolio.svg" width="49%" alt="Portfolio: Portfolio website"></a>
+  <a href="https://github.com/MuhammadFahad-offcl/VoxFlow_Website"><img src="assets/cards/VoxFlow_Website.svg" width="49%" alt="VoxFlow_Website: repository"></a>
+  <a href="https://github.com/MuhammadFahad-offcl/WhatsApp-Appointment-Agent-n8n"><img src="assets/cards/WhatsApp-Appointment-Agent-n8n.svg" width="49%" alt="WhatsApp-Appointment-Agent-n8n: repository"></a>
+  <a href="https://github.com/MuhammadFahad-offcl/N8N-Automation-Hub"><img src="assets/cards/N8N-Automation-Hub.svg" width="49%" alt="N8N-Automation-Hub: Practice Workflows"></a>
+</p>
 <!-- PROJECTS:END -->
 
 ## 🔭 Right now
