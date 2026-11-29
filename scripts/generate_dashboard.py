@@ -18,13 +18,19 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import sys
+import textwrap
 import urllib.error
 import urllib.request
 
 LOGIN = os.environ.get("PROFILE_LOGIN", "MuhammadFahad-offcl")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "dashboard.svg")
+ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+OUT = os.path.join(ROOT, "assets", "dashboard.svg")
+CARDS_DIR = os.path.join(ROOT, "assets", "cards")
+README = os.path.join(ROOT, "README.md")
+CARD_COUNT = 6  # latest pushed repos shown as cards (even number looks best)
 HEATMAP_WEEKS = 26
 EXCLUDE_LANGS = {"Jupyter Notebook"}  # keep the language bar about real code
 
@@ -85,7 +91,7 @@ def fetch():
 
     repos, page = [], 1
     while True:
-        batch = rest(f"/users/{LOGIN}/repos?type=owner&per_page=100&page={page}")
+        batch = rest(f"/users/{LOGIN}/repos?type=owner&sort=pushed&per_page=100&page={page}")
         repos += batch
         if len(batch) < 100:
             break
@@ -104,6 +110,7 @@ def fetch():
         "days": days, "total_all": total_all, "since": created.year,
         "repos": len(own), "followers": user["followers"]["totalCount"],
         "langs": langs,
+        "repo_list": own,
     }
 
 
@@ -319,12 +326,102 @@ def render(data, today):
     return "".join(parts).replace("{H}", str(H)) + "</svg>"
 
 
+# ------------------------------------------------------------ project cards
+
+
+def ago(iso, now):
+    t = dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    secs = max(0, int((now - t).total_seconds()))
+    for size, unit in ((86400 * 30, "mo"), (86400 * 7, "w"), (86400, "d"), (3600, "h"), (60, "m")):
+        if secs >= size:
+            return f"{secs // size}{unit} ago"
+    return "just now"
+
+
+def clip(text, n):
+    text = " ".join(str(text).split())
+    return text if len(text) <= n else text[: n - 1].rstrip() + "…"
+
+
+def last_commit(full_name):
+    try:
+        c = rest(f"/repos/{full_name}/commits?per_page=1")
+        return c[0]["commit"]["message"].splitlines()[0] if c else ""
+    except Exception:
+        return ""
+
+
+def card_svg(repo, commit, now):
+    lang = repo.get("language") or ""
+    col = LANG_COLORS.get(lang, "#38BDF8")
+    desc = textwrap.wrap(repo.get("description") or "", 46)[:2]
+    if len(textwrap.wrap(repo.get("description") or "", 46)) > 2:
+        desc[1] = clip(desc[1] + " …", 46)
+    out = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="430" height="176" viewBox="0 0 430 176" '
+        f'role="img" aria-label="{esc(repo["name"])}">',
+        f"<style>{CSS}</style>",
+        f'<rect x=".5" y=".5" width="429" height="175" rx="16" fill="#0F172A" stroke="#1E293B"/>',
+        f'<rect x="0" y="24" width="4" height="128" rx="2" fill="{col}"/>',
+        f'<text x="24" y="40" class="s" style="font-size:18px;font-weight:700;fill:#F8FAFC">{esc(clip(repo["name"], 27))}</text>',
+        f'<text x="408" y="39" text-anchor="end" class="m d" style="font-size:12px">{esc(ago(repo["pushed_at"], now))}</text>',
+    ]
+    for i, line in enumerate(desc):
+        out.append(f'<text x="24" y="{68 + i * 20}" class="s l" style="font-size:14px">{esc(line)}</text>')
+    if commit:
+        out.append(f'<text x="24" y="124" class="m" style="font-size:12.5px;fill:#7DD3FC">› {esc(clip(commit, 46))}</text>')
+    x = 24
+    if lang:
+        out.append(f'<circle cx="{x + 5}" cy="152" r="5" fill="{col}"/>')
+        out.append(f'<text x="{x + 16}" y="157" class="s l" style="font-size:13px">{esc(lang)}</text>')
+        x += 24 + 8 * len(lang)
+    if repo.get("stargazers_count"):
+        out.append(f'<text x="{x}" y="157" class="s d" style="font-size:13px">★ {repo["stargazers_count"]}</text>')
+        x += 44
+    if repo.get("homepage"):
+        out.append(f'<text x="406" y="157" text-anchor="end" class="s" style="font-size:13px;fill:#38BDF8">live ↗</text>')
+    return "".join(out) + "</svg>"
+
+
+def build_cards(repos, now):
+    """Write assets/cards/*.svg and return the README block."""
+    picks = [r for r in repos if r["name"].lower() != LOGIN.lower() and not r.get("archived")][:CARD_COUNT]
+    os.makedirs(CARDS_DIR, exist_ok=True)
+    for f in os.listdir(CARDS_DIR):
+        if f.endswith(".svg"):
+            os.remove(os.path.join(CARDS_DIR, f))
+    lines = ['<p align="center">']
+    for r in picks:
+        fn = re.sub(r"[^A-Za-z0-9_.-]", "_", r["name"]) + ".svg"
+        with open(os.path.join(CARDS_DIR, fn), "w", encoding="utf-8") as f:
+            f.write(card_svg(r, last_commit(r["full_name"]), now))
+        alt = esc(f'{r["name"]}: {r.get("description") or "repository"}')
+        lines.append(f'  <a href="{r["html_url"]}"><img src="assets/cards/{fn}" width="49%" alt="{alt}"></a>')
+    lines.append("</p>")
+    return "\n".join(lines)
+
+
+def update_readme(block):
+    with open(README, encoding="utf-8") as f:
+        text = f.read()
+    pat = re.compile(r"(<!-- PROJECTS:START -->).*?(<!-- PROJECTS:END -->)", re.S)
+    if not pat.search(text):
+        print("README has no PROJECTS markers; skipped")
+        return
+    new = pat.sub(lambda m: f"{m.group(1)}\n{block}\n{m.group(2)}", text)
+    if new != text:
+        with open(README, "w", encoding="utf-8") as f:
+            f.write(new)
+
+
 def main():
     today = dt.datetime.now(dt.timezone.utc).date()
     if "--placeholder" in sys.argv:
         svg = render(None, today)
     else:
-        svg = render(fetch(), today)
+        data = fetch()
+        svg = render(data, today)
+        update_readme(build_cards(data["repo_list"], dt.datetime.now(dt.timezone.utc)))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(svg)

@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Draw assets/dashboard.svg
+      - name: Draw dashboard and project cards
         env:
           PROFILE_LOGIN: ${{ github.repository_owner }}
           # Optional: add a PROFILE_TOKEN secret (classic PAT, read:user) to count private contributions.
@@ -32,12 +32,12 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- assets/dashboard.svg; then
+          if [ -z "$(git status --porcelain -- assets README.md)" ]; then
             echo "No changes"
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/dashboard.svg
+          git add -A assets README.md
           git commit -m "chore: redraw dashboard"
           git push

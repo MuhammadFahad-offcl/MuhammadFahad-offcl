@@ -89,6 +89,11 @@ fahad = {
 
 </details>
 
+## 🔥 Latest pushes
+
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
+
 ## 🔭 Right now
 
 - 🛠️ Building **VoxFlow Lead Engine** v1 (due Dec 2026): find businesses → score need → Urdu AI call → book a meeting.
