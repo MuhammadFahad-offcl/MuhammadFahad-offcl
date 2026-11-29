@@ -85,6 +85,7 @@ fahad = {
 - [**HaqFlow**](https://github.com/MuhammadFahad-offcl/HaqFlow-AI-Hackathon-Project): guides people in Pakistan to the public support programs they qualify for (BISP, Bait-ul-Mal, Sehat Card). FastAPI · React 19.
 - [**UniWell AI**](https://github.com/MuhammadFahad-offcl/Uniwell-AI-Hackathon-Project): turns student deadlines and daily check-ins into an adaptive study plan. TypeScript · FastAPI · Gemini/Groq.
 - [**n8n Automation Hub**](https://github.com/MuhammadFahad-offcl/N8N-Automation-Hub): importable n8n workflows, starting with a lead intake pipeline (MySQL + WhatsApp).
+- [**MCP Research Server**](https://github.com/MuhammadFahad-offcl/MCP-Research-Server): Express API with 10 finance and research tools for n8n AI agents (Yahoo Finance, SEC EDGAR), with API-key auth and tests. Node.js · Express.
 - [**VoxFlow website**](https://voxflow.agency): my agency's site, with a try-it-yourself WhatsApp booking demo in English and Roman Urdu.
 
 </details>
