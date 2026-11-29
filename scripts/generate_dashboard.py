@@ -29,10 +29,10 @@ HEATMAP_WEEKS = 26
 EXCLUDE_LANGS = {"Jupyter Notebook"}  # keep the language bar about real code
 
 LANG_COLORS = {
-    "Python": "#3776AB", "TypeScript": "#3178C6", "JavaScript": "#F7DF1E",
-    "HTML": "#E34C26", "CSS": "#9B5DE5", "C++": "#F34B7D", "C": "#8A8A8A",
+    "Python": "#34D399", "TypeScript": "#3178C6", "JavaScript": "#F7DF1E",
+    "HTML": "#E34C26", "CSS": "#C084FC", "C++": "#F34B7D", "C": "#8A8A8A",
     "Java": "#B07219", "Shell": "#89E051", "Dockerfile": "#2496ED",
-    "PLpgSQL": "#336791", "SCSS": "#C6538C", "Go": "#00ADD8", "Rust": "#DEA584",
+    "PLpgSQL": "#818CF8", "SCSS": "#C6538C", "Go": "#00ADD8", "Rust": "#DEA584",
 }
 FALLBACK = ["#06B6D4", "#8B5CF6", "#F59E0B", "#10B981", "#EC4899", "#64748B"]
 
@@ -295,7 +295,7 @@ def render(data, today):
         items = sorted(data["langs"].items(), key=lambda kv: -kv[1])
         total = sum(n for _, n in items)
         top, rest = items[:6], sum(n for _, n in items[6:])
-        if rest:
+        if rest / total >= 0.005:
             top.append(("Other", rest))
         x = px
         parts.append('<g clip-path="url(#bar)">')
