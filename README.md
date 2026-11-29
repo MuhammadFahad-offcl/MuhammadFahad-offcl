@@ -36,7 +36,7 @@ fahad = {
   <tr>
     <td align="center" width="25%"><h3>1 AI agent</h3>in production with real patients, which I host and maintain for a paying client<br><sub><a href="https://github.com/MuhammadFahad-offcl/WhatsApp-Appointment-Agent-n8n#demo">see the demo &amp; workflow</a></sub></td>
     <td align="center" width="25%"><h3>100+ students</h3>tested Campus2Career AI, my resume-vs-job gap analyser<br><sub><a href="https://campus2career-ai.vercel.app/">try it live</a></sub></td>
-    <td align="center" width="25%"><h3>National finalist</h3>Alibaba Cloud AI Hackathon 2026 (Bano Qabil)</td>
+    <td align="center" width="25%"><h3>National finalist</h3>Alibaba Cloud AI Hackathon Pakistan 2026, National Final in Islamabad<br><sub><a href="https://aihackathon.cognix-pk.com/certificate/7XXV-CJB0-DEJR">verify the certificate</a></sub></td>
     <td align="center" width="25%"><h3>Team lead</h3>of a 5-developer team that shipped Rehnuma in 24 hours<br><sub><a href="https://github.com/MuhammadFahad-offcl/Rehnuma-Hackathon-Project#team">see the team table</a></sub></td>
   </tr>
 </table>
