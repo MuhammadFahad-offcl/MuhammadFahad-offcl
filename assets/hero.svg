@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Hi, I'm Fahad. AI automation engineer building WhatsApp and voice agents.">
+  <style>
+    .s{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .rot{opacity:0;animation:cycle 12s infinite both}
+    .r1{opacity:1;animation-delay:0s}.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}
+    .rise{animation:rise .8s ease-out both}
+    .dot{animation:pulse 2s ease-in-out infinite}
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes cycle{0%{opacity:0;transform:translateY(8px)}3%{opacity:1;transform:none}22%{opacity:1;transform:none}25%{opacity:0;transform:translateY(-8px)}100%{opacity:0}}
+    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1224"/><stop offset="1" stop-color="#0A0F1E"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity=".28"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="1" r="1">
+      <stop offset="0" stop-color="#6366F1" stop-opacity=".22"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E293B" stroke-opacity=".55"/>
+    </pattern>
+    <clipPath id="clip"><rect x=".5" y=".5" width="879" height="299" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="880" height="300" fill="url(#bg)"/>
+    <rect width="880" height="300" fill="url(#grid)"/>
+    <circle cx="880" cy="0" r="360" fill="url(#glowA)"/>
+    <circle cx="0" cy="300" r="320" fill="url(#glowB)"/>
+  </g>
+  <rect x=".5" y=".5" width="879" height="299" rx="24" fill="none" stroke="#1E293B"/>
+
+  <!-- monogram -->
+  <g class="float">
+    <rect x="48" y="52" width="84" height="84" rx="22" fill="url(#brand)"/>
+    <text x="90" y="108" text-anchor="middle" class="s" font-size="40" font-weight="800" fill="#fff" letter-spacing="-1">MF</text>
+  </g>
+
+  <!-- status -->
+  <g class="rise" style="animation-delay:.2s">
+    <rect x="640" y="48" width="192" height="34" rx="17" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".45"/>
+    <circle cx="662" cy="65" r="5" fill="#34D399" class="dot"/>
+    <text x="676" y="70" class="s" font-size="14" font-weight="600" fill="#A7F3D0">Open to internships</text>
+  </g>
+
+  <!-- headline -->
+  <g class="rise" style="animation-delay:.05s">
+    <text x="156" y="88" class="s" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="-1.5">Hi, I'm <tspan fill="url(#word)">Fahad</tspan></text>
+    <text x="158" y="122" class="s" font-size="17" fill="#94A3B8">AI automation engineer · founder of VoxFlow AI · Lahore, Pakistan</text>
+  </g>
+
+  <!-- rotating line -->
+  <g class="m" font-size="21" fill="#E2E8F0">
+    <text x="48" y="188" class="m rot r1" font-size="21">&gt; I build WhatsApp &amp; voice AI agents<tspan fill="#38BDF8">_</tspan></text>
+    <text x="48" y="188" class="m rot r2" font-size="21">&gt; one is live with real patients<tspan fill="#38BDF8">_</tspan></text>
+    <text x="48" y="188" class="m rot r3" font-size="21">&gt; n8n · Python · TypeScript · LLM APIs<tspan fill="#38BDF8">_</tspan></text>
+    <text x="48" y="188" class="m rot r4" font-size="21">&gt; AI interprets, code decides<tspan fill="#38BDF8">_</tspan></text>
+  </g>
+
+  <!-- pills -->
+  <g class="s" font-size="15" font-weight="600">
+    <g class="rise" style="animation-delay:.3s">
+      <rect x="48" y="226" width="168" height="38" rx="19" fill="#38BDF8" fill-opacity=".12" stroke="#38BDF8" stroke-opacity=".5"/>
+      <text x="132" y="250" text-anchor="middle" fill="#BAE6FD">WhatsApp agents</text>
+    </g>
+    <g class="rise" style="animation-delay:.4s">
+      <rect x="230" y="226" width="116" height="38" rx="19" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".5"/>
+      <text x="288" y="250" text-anchor="middle" fill="#DDD6FE">Voice AI</text>
+    </g>
+    <g class="rise" style="animation-delay:.5s">
+      <rect x="360" y="226" width="150" height="38" rx="19" fill="#FB7185" fill-opacity=".12" stroke="#FB7185" stroke-opacity=".5"/>
+      <text x="435" y="250" text-anchor="middle" fill="#FECDD3">n8n workflows</text>
+    </g>
+    <g class="rise" style="animation-delay:.6s">
+      <rect x="524" y="226" width="150" height="38" rx="19" fill="#F59E0B" fill-opacity=".12" stroke="#F59E0B" stroke-opacity=".5"/>
+      <text x="599" y="250" text-anchor="middle" fill="#FDE68A">Lead-gen AI</text>
+    </g>
+  </g>
+</svg>

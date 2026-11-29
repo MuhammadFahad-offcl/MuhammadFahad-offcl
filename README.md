@@ -1,19 +1,17 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:3B82F6&height=200&section=header&text=Muhammad%20Fahad&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Automation%20Engineer%20%C2%B7%20Founder%20of%20VoxFlow%20AI&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Fahad — AI Automation Engineer">
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/muhammadfahad-offcl">
-    <img src="https://readme-typing-svg.demolab.com/?lines=I+build+WhatsApp+%26+voice+AI+agents;Running+an+AI+agent+in+production+for+a+clinic;n8n+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+LLM+APIs;Open+to+AI+%2F+automation+internships&font=Fira%20Code&size=20&color=2563EB&center=true&vCenter=true&width=560&height=45&duration=3500&pause=900" alt="I build WhatsApp and voice AI agents">
-  </a>
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Fahad. AI automation engineer building WhatsApp and voice agents.">
 </p>
 
 <p align="center">
   <a href="mailto:muhammadfahad.offcl@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://linkedin.com/in/muhammadfahad-offcl"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://voxflow.agency"><img src="https://img.shields.io/badge/VoxFlow_AI-Agency-1E3A8A?style=for-the-badge&logo=rocket&logoColor=white" alt="VoxFlow AI"></a>
   <a href="https://github.com/MuhammadFahad-offcl/Portfolio/blob/main/public/Muhammad_Fahad_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
   <a href="https://muhammadfahad.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+</p>
+
+<p align="center">
+  <img src="assets/dashboard.svg" width="100%" alt="GitHub activity dashboard: contributions, streaks, repositories, a 6-month contribution graph and most used languages. Redrawn every night.">
 </p>
 
 ---
@@ -104,6 +102,4 @@ fahad = {
   <a href="mailto:muhammadfahad.offcl@gmail.com">muhammadfahad.offcl@gmail.com</a> · <a href="https://linkedin.com/in/muhammadfahad-offcl">LinkedIn</a> · <a href="https://voxflow.agency">VoxFlow AI</a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:1E3A8A&height=100&section=footer" width="100%" alt="">
-</p>
+<p align="center"><sub>The dashboard above is drawn from live GitHub data by a nightly <a href="scripts/generate_dashboard.py">script</a> and GitHub Action in this repo.</sub></p>
