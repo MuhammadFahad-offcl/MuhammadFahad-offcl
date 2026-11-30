@@ -94,12 +94,12 @@ fahad = {
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/MuhammadFahad-offcl/voxflow-lead-engine"><img src="assets/cards/voxflow-lead-engine.svg" width="49%" alt="voxflow-lead-engine: Evidence-based lead engine for local businesses: finds clinics, scores them, and picks one service per lead with a HazelJS agent. Demo mode included. Calls and booking are on the roadmap."></a>
-  <a href="https://github.com/MuhammadFahad-offcl/Webathon"><img src="assets/cards/Webathon.svg" width="49%" alt="Webathon: repository"></a>
-  <a href="https://github.com/MuhammadFahad-offcl/Portfolio"><img src="assets/cards/Portfolio.svg" width="49%" alt="Portfolio: Portfolio website"></a>
-  <a href="https://github.com/MuhammadFahad-offcl/VoxFlow_Website"><img src="assets/cards/VoxFlow_Website.svg" width="49%" alt="VoxFlow_Website: repository"></a>
-  <a href="https://github.com/MuhammadFahad-offcl/WhatsApp-Appointment-Agent-n8n"><img src="assets/cards/WhatsApp-Appointment-Agent-n8n.svg" width="49%" alt="WhatsApp-Appointment-Agent-n8n: repository"></a>
-  <a href="https://github.com/MuhammadFahad-offcl/N8N-Automation-Hub"><img src="assets/cards/N8N-Automation-Hub.svg" width="49%" alt="N8N-Automation-Hub: Practice Workflows"></a>
+  <a href="https://github.com/MuhammadFahad-offcl/N8N-Automation-Hub"><img src="assets/cards/N8N-Automation-Hub.svg" width="49%" alt="N8N-Automation-Hub: Importable n8n workflows for real business problems: lead intake, data cleaning and automatic WhatsApp replies."></a>
+  <a href="https://github.com/MuhammadFahad-offcl/AI-Contact-Form-Agent-n8n"><img src="assets/cards/AI-Contact-Form-Agent-n8n.svg" width="49%" alt="AI-Contact-Form-Agent-n8n: n8n workflow that scrapes website contact forms, maps the fields with an LLM, submits outreach messages and logs every result to Google Sheets."></a>
+  <a href="https://github.com/MuhammadFahad-offcl/Webathon"><img src="assets/cards/Webathon.svg" width="49%" alt="Webathon: ExamSys: a secure examination management system with role-based access, server-enforced timing, offline-resilient answers and verifiable results. Next.js, Prisma, PostgreSQL."></a>
+  <a href="https://github.com/MuhammadFahad-offcl/Rehnuma-Hackathon-Project"><img src="assets/cards/Rehnuma-Hackathon-Project.svg" width="49%" alt="Rehnuma-Hackathon-Project: Rehnuma: a sourced university, fee and scholarship plan for Pakistani matric/inter students. Numbers come from code and a sourced dataset, never from the AI. FastAPI and React."></a>
+  <a href="https://github.com/MuhammadFahad-offcl/VoxFlow_Website"><img src="assets/cards/VoxFlow_Website.svg" width="49%" alt="VoxFlow_Website: Website of VoxFlow AI Solutions, an AI automation agency in Lahore: WhatsApp agents, voice agents and workflow automation for businesses."></a>
+  <a href="https://github.com/MuhammadFahad-offcl/WhatsApp-Appointment-Agent-n8n"><img src="assets/cards/WhatsApp-Appointment-Agent-n8n.svg" width="49%" alt="WhatsApp-Appointment-Agent-n8n: n8n workflow: a WhatsApp appointment agent that books, reschedules and cancels by text or voice note, with Google Sheets scheduling and a PDF knowledge base."></a>
 </p>
 <!-- PROJECTS:END -->
 
