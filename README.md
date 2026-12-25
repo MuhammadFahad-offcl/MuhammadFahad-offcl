@@ -94,12 +94,12 @@ fahad = {
 
 <!-- PROJECTS:START -->
 <p align="center">
+  <a href="https://github.com/MuhammadFahad-offcl/card"><img src="assets/cards/card.svg" width="49%" alt="card: repository"></a>
+  <a href="https://github.com/MuhammadFahad-offcl/VoxFlow_Website"><img src="assets/cards/VoxFlow_Website.svg" width="49%" alt="VoxFlow_Website: Website of VoxFlow AI Solutions, an AI automation agency in Lahore: WhatsApp agents, voice agents and workflow automation for businesses."></a>
   <a href="https://github.com/MuhammadFahad-offcl/Trisys-website"><img src="assets/cards/Trisys-website.svg" width="49%" alt="Trisys-website: repository"></a>
   <a href="https://github.com/MuhammadFahad-offcl/Portfolio"><img src="assets/cards/Portfolio.svg" width="49%" alt="Portfolio: Personal portfolio of Muhammad Fahad: AI agents, n8n automation and web development. React, TypeScript, Vite and Tailwind."></a>
   <a href="https://github.com/MuhammadFahad-offcl/cryptopulse-ml"><img src="assets/cards/cryptopulse-ml.svg" width="49%" alt="cryptopulse-ml: Leakage-controlled machine learning pipeline for cryptocurrency trend prediction and paper trading."></a>
   <a href="https://github.com/MuhammadFahad-offcl/AI-YouTube-Automation-Internship-Project"><img src="assets/cards/AI-YouTube-Automation-Internship-Project.svg" width="49%" alt="AI-YouTube-Automation-Internship-Project: Big Brains Learning internship final project: AI Youube Automation System with n8n, Groq AI, Google Shees, Drive and Gmail (fictional test data)."></a>
-  <a href="https://github.com/MuhammadFahad-offcl/N8N-Automation-Hub"><img src="assets/cards/N8N-Automation-Hub.svg" width="49%" alt="N8N-Automation-Hub: Importable n8n workflows for real business problems: lead intake, data cleaning and automatic WhatsApp replies."></a>
-  <a href="https://github.com/MuhammadFahad-offcl/AI-Contact-Form-Agent-n8n"><img src="assets/cards/AI-Contact-Form-Agent-n8n.svg" width="49%" alt="AI-Contact-Form-Agent-n8n: n8n workflow that scrapes website contact forms, maps the fields with an LLM, submits outreach messages and logs every result to Google Sheets."></a>
 </p>
 <!-- PROJECTS:END -->
 
